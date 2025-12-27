@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="home-view">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light bg-transparent navbar-light">
+                <a class="navbar-brand" href="#">
+                    <h1 style="font-size:20px; font-family:Bree Serif;">Explore Nature</h1>
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav ml-auto">
+                        <a class="nav-link active" onclick="display('sectionhome')" id="navitem1"> Home <span class="sr-only">(current)</span>
+                        </a>
+                        <a class="nav-link" onclick="display('sectionmain')" id="navitem2">Products</a>
+                        <a class="nav-link" onclick="display('sectionabout')" id="navitem3">About</a>
+                        <a class="nav-link" onclick="display('sectioncontact')" id="navitem4">Contact</a>
+
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <section id="sectionhome">
+
+            <div class="home-content">
+                <h1 class="home-title" style="color:red;">Agriworld</h1>
+                <p style="color:white;">AgriWorld is your trusted platform for agricultural products, crop information, and farming resources.</br>Explore details about rice, wheat, maize, pulses, fruits, vegetables and more — all in one place</p>
+                <button class="home-button btn btn-info" onclick="display('sectionmain')">Open</button>
+            </div>
+
+        </section>
+
+        <section id="sectionmain">
+            <section>
+                <h1 style="font-size:20px; color:red;">AGRICULTURE PRODUCTS📖</h1>
+                <p>Agriworld poducts-Explore crops,Grains,Pulses,&Fruits</p>
+            </section>
+            <div class="back-image">
+                <!-- Crops Grid -->
+                <div class="grid">
+                    <div class="container">
+                        <div class="row">
+                            <div class=" col-12 card">
+                                <img src="https://t4.ftcdn.net/jpg/04/73/73/37/360_F_473733756_rS9ps9Ko6RcIj2j7G5FVLei4NdL9717r.jpg" alt="Rice" class="img">
+                                <h3 style="color:red; font-size:20px;">Rice</h3>
+                                <p>Rice is a staple food for over half the world’s population. It thrives in warm, wet climates.</p>
+                                <button class="button-products" onclick="display('sectionrice-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Rice" target="_blank">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://m.media-amazon.com/images/I/71xuH19n5YL._AC_UF1000,1000_QL80_.jpg" alt="Wheat" class="img">
+                                <h3 style="color:red; font-size:20px;">Wheat</h3>
+                                <p>Wheat is used to make bread, pasta, and other foods. It grows best in temperate regions.</p>
+                                <button class="button-products" onclick="display('sectionwheat-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Wheat" target="_blank">Details</a>
+                            </div>
+
+
+                            <div class="col-12 card">
+                                <img src="https://www.greendna.in/cdn/shop/products/sweetcorn3_600x.jpg?v=1595912260" alt="Maize" class="img">
+                                <h3 style="color:red; font-size:20px;">Maize (Corn)</h3>
+                                <p>Maize is a versatile crop used for food, animal feed, and biofuel production.</p>
+                                <button class="button-products" onclick="display('sectioncorn-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Maize" target="_blank">Details</a>
+                            </div>
+
+
+                            <div class="col-12 card">
+                                <img src="https://cdn.pixabay.com/photo/2020/07/09/20/05/sugarcane-5388628_1280.jpg" alt="Sugarcane" class="img">
+                                <h3 style="color:red; font-size:20px;">Sugarcane</h3>
+                                <p>A tall tropical crop used for producing sugar, ethanol, and jaggery.</p>
+                                <button class="button-products" onclick="display('sectionsugarcane-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Sugarcane" target="_blank">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://t4.ftcdn.net/jpg/06/84/31/79/360_F_684317966_Pn9qU1DEfW5zpwoj25znJ1i0VdaOM2Px.jpg" alt="Cotton" class="img">
+                                <h3 style="color:red; font-size:20px;">Cotton</h3>
+                                <p>Cotton provides natural fiber for textiles and is cultivated in warm, dry regions.</p>
+                                <button class="button-products" onclick="display('sectioncotton-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Cotton" target="_blank">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://www.shutterstock.com/image-photo/legumes-set-consisting-different-types-600w-1636527745.jpg" alt="Pulses" class="img">
+                                <h3 style="color:red; font-size:20px;">Pulses</h3>
+                                <p>Pulses such as moong, urad, and masoor are rich in protein and improve soil fertility.</p>
+                                <button class="button-products" onclick="display('sectionpulses-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Legume" target="_blank">Details</a>
+                            </div>
+
+
+                            <div class="col-12 card">
+                                <img src="https://img.freepik.com/free-photo/soybean-sauce-soybean-wooden-floor-soy-sauce-food-nutrition-concept_1150-26321.jpg" alt="Soybean" class="img">
+                                <h3 style="color:red; font-size:20px;">Soybean</h3>
+                                <p>Soybeans are a major source of oil and protein, widely used in food and animal feed.</p>
+                                <button class="button-products" onclick="display('sectionsoybean-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Soybean" target="_blank">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://thumbs.dreamstime.com/b/sunflower-seeds-roasted-salted-shelled-glass-bowl-surrounded-unshelled-black-white-blurred-42827063.jpg" alt="Sunflower" class="img">
+                                <h3 style="color:red; font-size:20px;">Sunflower</h3>
+                                <p>Sunflowers produce seeds rich in oil and add beauty to agricultural landscapes.</p>
+                                <button class="button-products" onclick="display('sectionsunflower-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Common_sunflower" target="_blank">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://png.pngtree.com/thumb_back/fh260/background/20220311/pngtree-ingredients-a-bowl-of-lentils-hd-photography-material-image_1032132.jpg" alt="Lentils" class="img">
+                                <h3 style="color:red; font-size:20px;">Lentils</h3>
+                                <p>Lentils are nutritious pulses grown mainly in dry regions for human consumption.</p>
+                                <button class="button-products" onclick="display('sectionlentils-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Lentil" target="_blank">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://m.media-amazon.com/images/I/71Pw4pgd69L.jpg" alt="Tea" class="img">
+                                <h3 style="color:red; font-size:20px;">Tea</h3>
+                                <p>Tea is one of the world’s favorite beverages, grown on hilly slopes with heavy rainfall.</p>
+                                <button class="button-products" onclick="display('sectiontea-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Tea" target="_blank">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://watermark.lovepik.com/photo/20211121/large/lovepik-coffee-bean-picture_500651963.jpg" alt="Coffee" class="img">
+                                <h3 style="color:red; font-size:20px;">Coffee</h3>
+                                <p>Coffee plants grow in tropical regions and produce beans that fuel mornings worldwide.</p>
+                                <button class="button-products" onclick="display('sectioncoffee-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Coffee" target="_blank">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://sharmaglobletrade.com/wp-content/uploads/2024/08/Mustard-Seeds.jpg" alt="Mustard" class="img">
+                                <h3 style="color:red; font-size:20px;">Mustard</h3>
+                                <p>Mustard is cultivated for its seeds, which are used to produce oil and spices.</p>
+                                <button class="button-products" onclick="display('sectionmustard-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Mustard_(condiment)">Details</a>
+                            </div>
+
+                            <div class="col-12 card">
+                                <img src="https://www.shutterstock.com/image-photo/macro-closeup-ripe-mango-hanging-260nw-2625659447.jpg" alt="Mustard" class="img">
+                                <h3 style="color:red; font-size:20px;">Mangos</h3>
+                                <p>Mangos are cultivated for its seeds or plants, which are used to make jucies.</p>
+                                <button class="button-products" onclick="display('sectionmango-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Mango">Details</a>
+                            </div>
+                            <div class="col-12 card">
+                                <img src="https://cdn.britannica.com/21/136021-050-FA97E7C7/Sorghum.jpg" alt="Sorghum" class="img">
+                                <h3 style="color:red; font-size:20px;">Sorghum (Jowar)</h3>
+                                <p>A hardy, drought-resistant cereal grain used for food, feed, and bioenergy.</p>
+                                <button class="button-products" onclick="display('sectionsorghum-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Sorghum" target="_blank">Details</a>
+                            </div>
+                            <div class="col-12 card">
+                                <img src="https://tiimg.tistatic.com/fp/1/006/037/barley-seeds-506.jpg" alt="Barley" class="img">
+                                <h3 style="color:red; font-size:20px;">Barley</h3>
+                                <p>Barley is a versatile cereal grain used in malting for beer, and health foods.</p>
+                                <button class="button-products" onclick="display('sectionbarley-info')">Know More</button>
+                                <a href="https://en.wikipedia.org/wiki/Barley" target="_blank">Details</a>
+                            </div>
+
+                        </div>
+                        <div class="bt d-flex flex-row">
+                            <div class="back-home mr-3">
+                                <button class="but btn btn-info" onclick="display('sectionhome')">Back</button>
+                            </div>
+
+                            <div class="back-home mr-5">
+                                <button class="but btn btn-info" onclick="display('sectionabout')">Next</button>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="sectionrice-info">
+            <div id="basmati-info" class="rice-info d-flex flex-row">
+                <img src="https://img.freepik.com/free-photo/top-view-raw-rice-inside-plate-dark-desk_179666-27235.jpg?semt=ais_hybrid&w=740&q=80" style="height:100px; width:100px;" alt="Basmati Rice">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Basmati Rice</h2>
+                    <p>Basmati rice is a long-grain, aromatic rice variety primarily grown in India and Pakistan. It is famous for its unique fragrance and delicate flavor, commonly used in biryanis and pulao dishes.</p>
+                </div>
+            </div>
+
+            <div id="jasmine-info" class="rice-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGdx0aTv2Qs_Xwu-bGUE28ck9e908LIURgDw&s" style="height:100px; width:100px;" alt="Jasmine Rice">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Jasmine Rice</h2>
+                    <p>Jasmine rice, native to Thailand, is a fragrant long-grain rice with a soft and slightly sticky texture when cooked. It pairs perfectly with Asian curries and stir-fries.</p>
+                </div>
+            </div>
+
+            <div id="brown-info" class="rice-info d-flex flex-row">
+                <img src="https://admin.chhayakart.com/storage/products/1737271189_34992.webp" style="height:100px; width:100px;" alt="Brown Rice">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Brown Rice</h2>
+                    <p>Brown rice is whole-grain rice with the bran and germ layers intact, making it more nutritious and rich in fiber compared to white rice. It has a nutty flavor and chewy texture.</p>
+                </div>
+            </div>
+
+            <div id="wild-info" class="rice-info d-flex flex-row">
+                <img src="https://thumbs.dreamstime.com/b/wild-white-brown-rice-wooden-bowl-isolated-background-85558693.jpg" style="height:100px; width:100px;" alt="Wild Rice">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Wild Rice</h2>
+                    <p>Wild rice isn’t true rice but the seed of aquatic grass. It has a distinct earthy flavor and chewy texture, often used in gourmet dishes and salads.</p>
+                </div>
+            </div>
+
+            <div id="sticky-info" class="rice-info d-flex flex-row">
+                <img src="https://ianbenites.com/wp-content/uploads/2020/08/LRM_20200811_204813-500x500.jpg" style="height:100px; width:100px;" alt="Sticky Rice">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Sticky Rice</h2>
+                    <p>Sticky rice, also called glutinous rice, is commonly used in Southeast Asian cuisines. It becomes sticky when cooked and is ideal for desserts and sushi.</p>
+                </div>
+            </div>
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectioncorn-info">
+            <div id="sweetcorn-info" class="corn-info d-flex flex-row">
+                <img src="https://t4.ftcdn.net/jpg/01/28/65/11/360_F_128651102_GUqRH2iHme6dU4XQ5kZLAW4VtUVUKXxR.jpg" style="height:100px; width:100px;" alt="Sweet Corn">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Sweet Corn</h2>
+                    <p>Sweet corn is a popular variety enjoyed for its tender kernels and natural sweetness. It’s often eaten boiled, grilled, or added to salads and soups.</p>
+                </div>
+            </div>
+
+            <div id="flintcorn-info" class="corn-info d-flex flex-row">
+                <img src="https://t3.ftcdn.net/jpg/17/38/01/28/360_F_1738012880_OM2G4jsXvBSRRUvZ71KacOCDau796Wl7.jpg" style="height:100px; width:100px;" alt="Flint Corn">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Flint Corn</h2>
+                    <p>Flint corn, also known as Indian corn, has hard, colorful kernels. It’s mainly used for decoration or ground into cornmeal for cooking.</p>
+                </div>
+            </div>
+
+            <div id="dentcorn-info" class="corn-info d-flex flex-row">
+                <img src="https://t4.ftcdn.net/jpg/04/87/89/61/360_F_487896138_5x5733pNJ6e4gxzU1o5oRV9sHlOtQWU0.jpg" style="height:100px; width:100px;" alt="Dent Corn">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Dent Corn</h2>
+                    <p>Dent corn, or field corn, is primarily used for livestock feed, industrial products, and processed foods like corn syrup and cornmeal.</p>
+                </div>
+            </div>
+            <div class="corn-info">
+                <h1 style="color:white; font-size:30px; text-align:center;">Uses of Corn</h1>
+            </div>
+
+            <div id="popcorn-info" class="corn-info d-flex flex-row">
+                <img src="https://png.pngtree.com/thumb_back/fh260/background/20230519/pngtree-popcorn-hd-wallpapers-image_2602445.jpg" style="height:100px; width:100px;" alt="Popcorn">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Popcorn</h2>
+                    <p>Popcorn is a special type of corn with hard kernels that pop when heated. It’s a favorite snack worldwide, often enjoyed with butter or seasonings.</p>
+                </div>
+            </div>
+
+            <div id="flourcorn-info" class="corn-info d-flex flex-row">
+                <img src="https://t4.ftcdn.net/jpg/01/74/80/41/360_F_174804142_vfrHv3li01xDk29XDUzk1NVIXfE78uit.jpg" style="height:100px; width:100px;" alt="Flour Corn">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Flour Corn</h2>
+                    <p>Flour corn has soft starch-filled kernels, making it ideal for producing corn flour and tortillas. It’s an ancient type widely used in traditional cuisines.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionwheat-info">
+            <div id="durum-info" class="wheat-info d-flex flex-row">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2025/2/489592016/ZZ/BC/MF/4370059/durum-wheat-500x500.jpeg" style="height:100px; width:100px;" alt="Durum Wheat">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Durum Wheat</h2>
+                    <p>Durum wheat is the hardest of all wheat varieties and is used to make pasta, semolina, and couscous due to its high protein content.</p>
+                </div>
+            </div>
+
+            <div id="emmer-info" class="wheat-info d-flex flex-row">
+                <img src="https://static.wixstatic.com/media/96f9f8_11678f8e9fad4397935203a36080105f~mv2.jpg/v1/fill/w_430,h_405,al_c,lg_1,q_80,enc_avif,quality_auto/96f9f8_11678f8e9fad4397935203a36080105f~mv2.jpg" style="height:100px; width:100px;" alt="Emmer Wheat">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Emmer Wheat</h2>
+                    <p>Emmer wheat is an ancient grain with a rich nutty flavor and high fiber content, often used in breads and traditional dishes.</p>
+                </div>
+            </div>
+
+            <div id="spelt-info" class="wheat-info d-flex flex-row">
+                <img src="https://t4.ftcdn.net/jpg/00/96/26/63/360_F_96266370_nexsH5u12lcp9Y2kqIPQz1CaRrRE2eJg.jpg" style="height:100px; width:100px;" alt="Spelt Wheat">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Spelt Wheat</h2>
+                    <p>Spelt wheat is known for its slightly sweet, nutty flavor and is used in whole-grain bread, pasta, and cereals.</p>
+                </div>
+            </div>
+
+            <div id="einkorn-info" class="wheat-info d-flex flex-row">
+                <img src="https://5.imimg.com/data5/HR/XA/MY-42119104/kamut-wheat-500x500.jpg" style="height:100px; width:100px;" alt="Einkorn Wheat">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Einkorn Wheat</h2>
+                    <p>Einkorn is one of the earliest cultivated forms of wheat, rich in nutrients and used for organic and ancient grain breads.</p>
+                </div>
+            </div>
+
+            <div id="bread-info" class="wheat-info d-flex flex-row">
+                <img src="https://tiimg.tistatic.com/fp/1/009/255/wheat-028.jpg" style="height:100px; width:100px;" alt="Bread Wheat">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Bread Wheat</h2>
+                    <p>Bread wheat is the most commonly grown variety, used for making bread, pastries, and flour products globally.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionsunflower-info">
+
+            <div id="blackoil-info" class="sunflower-info d-flex flex-row">
+                <img src="https://www.edenbrothers.com/cdn/shop/products/sunflower-seeds-black-oil-shk-1.jpg?v=1663164912&width=675" style="height:100px; width:100px;" alt="Black Oil Sunflower">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Black Oil Sunflower</h2>
+                    <p>Black oil sunflower seeds have thin shells and high oil content, making them ideal for oil production and animal feed.</p>
+                </div>
+            </div>
+
+            <div id="striped-info" class="sunflower-info d-flex flex-row">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2020/9/UE/RF/OD/112850534/striped-sunflower-seed.jpg" style="height:100px; width:100px;" alt="Striped Sunflower">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Striped Sunflower</h2>
+                    <p>Striped sunflower seeds are larger and commonly used as snacks and in bakery products due to their rich flavor.</p>
+                </div>
+            </div>
+
+            <div id="sunfloweroil-info" class="sunflower-info d-flex flex-row">
+                <img src="https://www.ariyancorp.com/wp-content/uploads/2021/03/Sunflower_AdobeStock_67768946_E.jpg" style="height:100px; width:100px;" alt="Sunflower Oil Seeds">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Sunflower Oil Seeds</h2>
+                    <p>These seeds are cultivated specifically for oil extraction, producing light, healthy cooking oil widely used worldwide.</p>
+                </div>
+            </div>
+
+            <div id="confection-info" class="sunflower-info d-flex flex-row">
+                <img src="https://tiimg.tistatic.com/fp/2/696/confection-sunflower-seeds-277.jpg" style="height:100px; width:100px;" alt="Confection Sunflower">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Confection Sunflower</h2>
+                    <p>Confection sunflower seeds are larger, have striped shells, and are commonly roasted and eaten as a snack.</p>
+                </div>
+            </div>
+
+            <div id="hulled-info" class="sunflower-info d-flex flex-row">
+                <img src="https://gonefarmers.com/cdn/shop/products/image_19416856-a41f-4d20-8301-3854ada0c784_1024x1024@2x.jpg?v=1601057967" style="height:100px; width:100px;" alt="Hulled Sunflower">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Hulled Sunflower</h2>
+                    <p>Hulled sunflower seeds have shells removed and are used in snacks, granola, salads, and health foods.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+
+        </section>
+
+        <section id="sectionsoybean-info">
+            <div id="yellowsoy-info" class="soybean-info d-flex flex-row">
+                <img src="https://tiimg.tistatic.com/fp/1/007/686/100-percent-pure-organic-yellow-soybean-rich-in-protein-229.jpg" style="height:100px; width:100px;" alt="Yellow Soybean">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Yellow Soybean</h2>
+                    <p>Yellow soybeans are the most common type, used for soy milk, tofu, and soy sauce production.</p>
+                </div>
+            </div>
+
+            <div id="blacksoy-info" class="soybean-info d-flex flex-row">
+                <img src="https://garhwalsweets.com/wp-content/uploads/2022/04/3.png" style="height:100px; width:100px;" alt="Black Soybean">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Black Soybean</h2>
+                    <p>Black soybeans have higher antioxidants and are often used in Asian cuisine and traditional medicine.</p>
+                </div>
+            </div>
+
+            <div id="greensoy-info" class="soybean-info d-flex flex-row">
+                <img src="https://m.media-amazon.com/images/I/71J5rFvgXiL.jpg" style="height:100px; width:100px;" alt="Green Soybean">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Green Soybean (Edamame)</h2>
+                    <p>Edamame are immature green soybeans rich in protein and fiber, commonly eaten boiled or steamed as a healthy snack.</p>
+                </div>
+            </div>
+
+            <div id="brownsoy-info" class="soybean-info d-flex flex-row">
+                <img src="https://annapolisseeds.com/cdn/shop/products/525-2_1050x700.jpg?v=1639774917" style="height:100px; width:100px;" alt="Brown Soybean">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Brown Soybean</h2>
+                    <p>Brown soybeans are used to produce soy flour and textured vegetable protein, often found in processed vegetarian foods.</p>
+                </div>
+            </div>
+
+            <div id="wildsoy-info" class="soybean-info d-flex flex-row">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Soybeanvarieties.jpg/250px-Soybeanvarieties.jpg" style="height:100px; width:100px;" alt="Wild Soybean">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Wild Soybean</h2>
+                    <p>Wild soybeans are native to East Asia and serve as genetic resources for developing resilient modern soybean varieties.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionpulses-info">
+            <div id="chickpea-info" class="pulses-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvSp0v7gKf1iB4mdjS__eXvi3Y2LTTZ8jZXQ&s" style="height:100px; width:100px;" alt="Chickpeas">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Chickpeas</h2>
+                    <p>Chickpeas, or garbanzo beans, are versatile legumes used in hummus, curries, and salads, packed with protein and fiber.</p>
+                </div>
+            </div>
+
+            <div id="blackgram-info" class="pulses-info d-flex flex-row">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Black_gram.jpg" style="height:100px; width:100px;" alt="Black Gram">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Black Gram (Urad Dal)</h2>
+                    <p>Black gram is a staple pulse in Indian cuisine, used in dosas, dals, and soups, rich in protein and iron.</p>
+                </div>
+            </div>
+
+            <div id="greengram-info" class="pulses-info d-flex flex-row">
+                <img src="https://myfavouritepastime.com/wp-content/uploads/2015/06/green-gram-mung-bean-myfavouritepastime-com_9673.jpg?w=730" style="height:100px; width:100px;" alt="Green Gram">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Green Gram (Moong Dal)</h2>
+                    <p>Green gram is highly nutritious and easily digestible, often sprouted or cooked in healthy Indian dishes.</p>
+                </div>
+            </div>
+
+            <div id="pigeonpea-info" class="pulses-info d-flex flex-row">
+                <img src="https://infonet-biovision.org/sites/default/files/styles/full_image_popup/public/2024-08/Fresh%20Pigeon%20peas%20in%20Nairobi%20market%2C%20Kenya.%20%E2%92%B8%20Foods%20of%20the%20Nairobi%20people.jpg?itok=HFMYUqdX" style="height:100px; width:100px;" alt="Pigeon Pea">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Pigeon Pea (Toor Dal)</h2>
+                    <p>Pigeon peas are widely cultivated in tropical regions and are an essential source of plant protein in many diets.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionsugarcane-info">
+            <div id="noble-info" class="sugarcane-info d-flex flex-row">
+                <img src="https://cdn.britannica.com/14/136114-004-03CEC43B/Sugarcane.jpg" style="height:100px; width:100px;" alt="Noble Sugarcane">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Noble Sugarcane</h2>
+                    <p>Noble sugarcane is a high-sugar variety used mainly for sugar production. It grows tall and thick with a juicy stem.</p>
+                </div>
+            </div>
+            <div id="hybridcane-info" class="sugarcane-info d-flex flex-row">
+                <img src="https://m.media-amazon.com/images/I/41nWtBxryGL._AC_UF1000,1000_QL80_.jpg" style="height:100px; width:100px;" alt="Hybrid Sugarcane">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Hybrid Sugarcane</h2>
+                    <p>Hybrid sugarcane varieties are developed for higher productivity, better sugar recovery, and improved adaptability to climate change.</p>
+                </div>
+            </div>
+
+            <div id="chewingcane-info" class="sugarcane-info d-flex flex-row">
+                <img src="https://www.shutterstock.com/image-photo/sugarcane-isolated-on-white-background-260nw-1702577425.jpg" style="height:100px; width:100px;" alt="Chewing Cane">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Chewing Cane</h2>
+                    <p>Chewing cane has soft, juicy stalks with a pleasant flavor, commonly eaten raw as a refreshing natural sweet.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectioncotton-info">
+            <div id="upland-info" class="cotton-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIQsqlLs2tIrmd4D_UcOMtFBu3KJBlsKk3dw&s" style="height:100px; width:100px;" alt="Upland Cotton">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Upland Cotton</h2>
+                    <p>Upland cotton is the most widely grown type, used for making clothing, textiles, and household fabrics.</p>
+                </div>
+            </div>
+
+            <div id="egyptian-info" class="cotton-info d-flex flex-row">
+                <img src="https://cdn.shopify.com/s/files/1/0497/1809/files/Cotton-plant-field.jpg?v=1588251695" style="height:100px; width:100px;" alt="Egyptian Cotton">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Egyptian Cotton</h2>
+                    <p>Egyptian cotton has extra-long fibers known for exceptional softness, sheen, and strength — ideal for luxury fabrics.</p>
+                </div>
+            </div>
+
+            <div id="pima-info" class="cotton-info d-flex flex-row">
+                <img src="https://italianartisan.com/wp-content/uploads/2024/11/MG_8665terry.webp" style="height:100px; width:100px;" alt="Pima Cotton">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Pima Cotton</h2>
+                    <p>Pima cotton, grown mainly in the U.S. and Peru, is a premium cotton type prized for smooth texture and durability.</p>
+                </div>
+            </div>
+
+            <div id="treecotton-info" class="cotton-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCEauDfqTTAIdZItXfvZFX3erkqG4FVA4USQ&s" style="height:100px; width:100px;" alt="Tree Cotton">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Tree Cotton</h2>
+                    <p>Tree cotton is native to India and used for coarse fabrics, yarn, and blending with other fibers.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectiontea-info">
+            <div id="greentea-info" class="tea-info d-flex flex-row">
+                <img src="https://images.meesho.com/images/products/547136028/7nj97_512.webp?width=512" style="height:100px; width:100px;" alt="Green Tea">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Green Tea</h2>
+                    <p>Green tea is minimally processed, rich in antioxidants, and known for its fresh flavor and health benefits.</p>
+                </div>
+            </div>
+
+            <div id="blacktea-info" class="tea-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSGJoXkaEFHFkT31AA5p3_0nbMtSZAPPaRg5VBToJeTqgTIA_wM4Qtj8k&s" style="height:100px; width:100px;" alt="Black Tea">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Black Tea</h2>
+                    <p>Black tea is fully oxidized, offering a strong flavor and rich aroma. It’s the most commonly consumed type worldwide.</p>
+                </div>
+            </div>
+
+            <div id="oolongtea-info" class="tea-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIPsQr6PwyPMVkarzdpVZos5cH8woZlt4tNDcKZwaYDD3TahXNI0YJMik&s" style="height:100px; width:100px;" alt="Oolong Tea">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Oolong Tea</h2>
+                    <p>Oolong tea combines the qualities of green and black teas, known for its floral aroma and smooth taste.</p>
+                </div>
+            </div>
+
+            <div id="whitetea-info" class="tea-info d-flex flex-row">
+                <img src="https://cdn2.bigcommerce.com/server2800/59819/product_images/uploaded_images/white-tea-2.jpg" style="height:100px; width:100px;" alt="White Tea">
+                <div>
+                    <h2 style="color:red; font-size:20px;">White Tea</h2>
+                    <p>White tea is the least processed tea, delicate in flavor, and cherished fhttps://cdn2.bigcommerce.com/server2800/59819/product_images/uploaded_images/white-tea-2.jpgor its high antioxidant content.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionlentils-info">
+            <div id="redlentil-info" class="lentils-info d-flex flex-row">
+                <img src="https://www.keepingthepeas.com/wp-content/uploads/2022/11/red-lentils-in-wood-bowl-500x500.jpg" style="height:100px; width:100px;" alt="Red Lentils">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Red Lentils</h2>
+                    <p>Red lentils cook quickly and become soft, making them perfect for soups, stews, and Indian dals.</p>
+                </div>
+            </div>
+
+            <div id="greylentil-info" class="lentils-info d-flex flex-row">
+                <img src="https://t4.ftcdn.net/jpg/01/01/26/33/360_F_101263333_4RT2LeunbajZcDo5QWDMIU5Dx95hU2dO.jpg" style="height:100px; width:100px;" alt="Green Lentils">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Green Lentils</h2>
+                    <p>Green lentils hold their shape well and have a mild peppery taste, ideal for salads and side dishes.</p>
+                </div>
+            </div>
+
+            <div id="brownlentil-info" class="lentils-info d-flex flex-row">
+                <img src="https://media.istockphoto.com/id/1413780541/photo/bowl-with-preserved-steamed-brown-lentils-close-up.jpg?s=612x612&w=0&k=20&c=5fZkKgxfAuAG8InEVgMeJ0MLKNmODRpvg9YbUeIi3yU=" style="height:100px; width:100px;" alt="Brown Lentils">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Brown Lentils</h2>
+                    <p>Brown lentils are the most common variety, with a mild flavor that works well in soups and casseroles.</p>
+                </div>
+            </div>
+
+            <div id="blackbelugalentil-info" class="lentils-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr0YuoWhPDbjQLfZDF-_T_p95WEdhYATurPQ&s" style="height:100px; width:100px;" alt="Black Beluga Lentils">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Black Beluga Lentils</h2>
+                    <p>These small black lentils resemble caviar and are rich in antioxidants, adding elegance to salads and dishes.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectioncoffee-info">
+            <div id="arabica-info" class="coffee-info d-flex flex-row">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2023/8/339013451/KN/BK/PP/45752229/arabica-coffee-beans-500x500.png" style="height:100px; width:100px;" alt="Arabica Coffee">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Arabica Coffee</h2>
+                    <p>Arabica coffee is known for its smooth, mild flavor and pleasant aroma. It makes up about 60% of global coffee production.</p>
+                </div>
+            </div>
+
+            <div id="robusta-info" class="coffee-info d-flex flex-row">
+                <img src="https://www.blackoutcoffee.com/cdn/shop/articles/46b70a2d817508fbd92e0898f84d4870_1200x.jpg?v=1652901462" style="height:100px; width:100px;" alt="Robusta Coffee">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Robusta Coffee</h2>
+                    <p>Robusta coffee has a stronger, more bitter taste and higher caffeine content, used in espresso and instant coffee.</p>
+                </div>
+            </div>
+
+            <div id="liberica-info" class="coffee-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScdCqjarP_Ox557VtQ1-Ad-uTi2QTwBEGI_F165Xj2mDthe0yIJUi9kkc9mdhr-HYlBNYn-aFbwpoUp_uylMKZmSX9aTVat9FbgDDCXcg&s=10" style="height:100px; width:100px;" alt="Liberica Coffee">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Liberica Coffee</h2>
+                    <p>Liberica coffee has large beans and a distinctive fruity aroma with a slightly woody flavor.</p>
+                </div>
+            </div>
+
+            <div id="excelsa-info" class="coffee-info d-flex flex-row">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2025/9/545506583/GT/DA/ID/252997500/excelsa-coffee-500x500.jpg" style="height:100px; width:100px;" alt="Excelsa Coffee">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Excelsa Coffee</h2>
+                    <p>Excelsa coffee adds a tart and fruity note to blends, often used to enhance the complexity of premium roasts.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionmustard-info">
+            <div id="blackmustard-info" class="mustard-info d-flex flex-row">
+                <img src="https://chakkiwalle.com/cdn/shop/files/black-mustard-seed.jpg?v=1707821353&width=1445" style="height:100px; width:100px;" alt="Black Mustard">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Black Mustard</h2>
+                    <p>Black mustard seeds are small, sharp, and pungent, widely used in Indian cooking and pickling.</p>
+                </div>
+            </div>
+
+            <div id="brownmustard-info" class="mustard-info d-flex flex-row">
+                <img src="https://5.imimg.com/data5/RF/LD/JR/SELLER-16304077/brown-mustard-seeds.jpg" style="height:100px; width:100px;" alt="Brown Mustard">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Brown Mustard</h2>
+                    <p>Brown mustard seeds have a strong flavor, commonly used in Dijon mustard and spicy condiments.</p>
+                </div>
+            </div>
+
+            <div id="yellowmustard-info" class="mustard-info d-flex flex-row">
+                <img src="https://m.media-amazon.com/images/I/61ronm+-88L._AC_UF894,1000_QL80_.jpg" style="height:100px; width:100px;" alt="Yellow Mustard">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Yellow Mustard</h2>
+                    <p>Yellow mustard has a mild flavor and bright color, used for classic mustard sauces and salad dressings.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionmango-info">
+            <div id="alphonso-info" class="mango-info d-flex flex-row">
+                <img src="https://alphonsomango.in/cdn/shop/articles/img-1738571803380_91c02d8c-8a6e-4357-8120-c25ecd8ceb71.jpg?v=1741529236" style="height:100px; width:100px;" alt="Alphonso Mango">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Alphonso Mango</h2>
+                    <p>Known as the “King of Mangoes,” Alphonso has a rich, creamy texture and sweet aroma, grown mainly in Maharashtra, India.</p>
+                </div>
+            </div>
+
+            <div id="dasheri-info" class="mango-info d-flex flex-row">
+                <img src="https://veliyathgarden.com/cdn/shop/files/dasheriiiiiii_1946x.jpg?v=1687523603" style="height:100px; width:100px;" alt="Dasheri Mango">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Dasheri Mango</h2>
+                    <p>Dasheri mangoes are long, sweet, and fiberless, famous for their smooth texture and rich flavor.</p>
+                </div>
+            </div>
+
+            <div id="kesari-info" class="mango-info d-flex flex-row">
+                <img src="https://media.istockphoto.com/id/534608466/photo/popular-kesar-mangoes-with-light-green-backround-isolated.jpg?s=612x612&w=0&k=20&c=NaO6CL6Ov_bEaq_MswWNzLnwQBuzRGmnlT-eqLhaOhU=" style="height:100px; width:100px;" alt="Kesar Mango">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Kesar Mango</h2>
+                    <p>Kesar mangoes are bright orange, juicy, and aromatic, often used in desserts and juices.</p>
+                </div>
+            </div>
+
+            <div id="banganapalli-info" class="mango-info d-flex flex-row">
+                <img src="https://www.padmamnursery.com/cdn/shop/files/C04819.jpg?v=1728317285" style="height:100px; width:100px;" alt="Banganapalli Mango">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Banganapalli Mango</h2>
+                    <p>Banganapalli is a large, golden-yellow variety from Andhra Pradesh with a smooth texture and rich sweetness.</p>
+                </div>
+            </div>
+
+            <div id="neelum-info" class="mango-info d-flex flex-row">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIGeVw4nXEBaRvU32rATLGLFyit2ps1WWXSg&s" style="height:100px; width:100px;" alt="Neelum Mango">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Neelum Mango</h2>
+                    <p>Neelum mangoes are small and aromatic, known for their sweet flavor and long shelf life.</p>
+                </div>
+            </div>
+
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionsorghum-info">
+            <div id="jowar-info" class="sorghum-info d-flex flex-row">
+                <img src="https://www.boraindia.com/wp-content/uploads/2017/05/Jowar-Sorghum.jpg" style="height:100px; width:100px;" alt="Jowar">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Jowar (Great Millet)</h2>
+                    <p>Jowar is a major source of dietary energy and protein in semi-arid regions. It is gluten-free and can be ground into flour.</p>
+                </div>
+            </div>
+            <div id="sugarsorghum-info" class="sorghum-info d-flex flex-row">
+                <img src="https://trueloveseeds.com/cdn/shop/products/sugardripsorghum_23661290-0ad9-424b-8d6e-1dabe661207d_2048x.JPG?v=1571609432" style="height:100px; width:100px;" alt="Sweet Sorghum">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Sweet Sorghum</h2>
+                    <p>Sweet sorghum is grown primarily for its sweet stalks, which are crushed to produce syrup or fermented for ethanol.</p>
+                </div>
+            </div>
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionbarley-info">
+            <div id="hulledbarley-info" class="barley-info d-flex flex-row">
+                <img src="https://5.imimg.com/data5/GE/IT/MY-5929034/hulled-barley-500x500.jpg" style="height:100px; width:100px;" alt="Hulled Barley">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Hulled Barley</h2>
+                    <p>This whole grain is minimally processed, retaining its bran and germ, making it highly nutritious and chewy.</p>
+                </div>
+            </div>
+            <div id="pearlbarley-info" class="barley-info d-flex flex-row">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Barley_grains.jpg/1200px-Barley_grains.jpg" style="height:100px; width:100px;" alt="Pearl Barley">
+                <div>
+                    <h2 style="color:red; font-size:20px;">Pearl Barley</h2>
+                    <p>Pearl barley has been polished to remove the outer layers, which reduces cooking time and results in a softer texture.</p>
+                </div>
+            </div>
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+        </section>
+        <section id="sectionabout" class="about-section bg-transparent" style="color:white;">
+            <h2 style="color:blue;">About Us</h2>
+            <p style="color:white; font-size:15px;">
+                Welcome to <strong>AgriWorld</strong> — your gateway to experiencing the beauty of rural life.
+                We help you explore villages and farms, where you can witness the hard work and dedication
+                of our farmers up close. Through our platform, you can connect with nature, learn about sustainable
+                farming practices, and gain insights into how your favorite agricultural products are grown and harvested.
+            </p>
+
+            <p style="color:white; font-size:15px;">
+                Our mission is to bring people closer to the roots of agriculture — to feel the soil, see the crops,
+                and appreciate the efforts that nourish our world. Whether you want to learn, explore, or simply reconnect
+                with nature, <strong>AgriWorld</strong> is here to guide your journey through the heart of farming life.
+            </p>
+            <div class="back-home mb-3">
+                <button class="but btn btn-info" onclick="display('sectionmain')">Back</button>
+            </div>
+            <div class="back-home mb-3">
+                <button class="but btn btn-info" onclick="display('sectioncontact')">Next</button>
+            </div>
+        </section>
+
+        <section id="sectioncontact" class="section bg-transparent">
+            <h2 style="color:red;">Contact Agerworld</h2>
+            <p style="color:red;">Reach us for Agriculture information&support</p>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="date" placeholder="Booking for date" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn mb-3">Book Now</button>
+            </form>
+            <div class="back-home">
+                <button class="but btn btn-info" onclick="display('sectionhome')">Back</button>
+            </div>
+        </section>
+
+
+
+
+    </div>
+
+
+
+
+    <!-- Home Section -->
+
+
+
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+
+
+</body>
+
+</html>
